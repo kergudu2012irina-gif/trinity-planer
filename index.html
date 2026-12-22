@@ -1,0 +1,272 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Годовой планер · Ирина Великая</title>
+<meta name="theme-color" content="#101113">
+<script src="https://telegram.org/js/telegram-web-app.js?65"></script>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#fff4e8;background:#101113;font:16px/1.5 "Segoe UI",Arial,sans-serif}button,textarea,select{font:inherit;color:inherit}button,select{cursor:pointer;background:transparent;border:0;padding:0}button:hover{filter:brightness(1.16);color:#ffe0a2}button:focus-visible,textarea:focus,select:focus{outline:2px solid #ffd277;outline-offset:3px}
+#scene{position:absolute;inset:0;width:100%;height:100%;z-index:-1}body:has(.cover){position:relative}header,main,.route{width:min(1150px,88%);margin:auto}header,.row,.nav,.brand,.route,.tag{display:flex;align-items:center;gap:14px}header,.nav,.route{justify-content:space-between}header{height:94px;border-bottom:1px solid #fff2}.brand{font:24px Georgia}.brand svg{color:#f3ce87}.menu{font-size:15px;display:flex;align-items:center;gap:10px}.menu:before{content:"";width:20px;height:6px;border-block:1.5px solid}
+.cover{min-height:calc(100svh - 94px);display:flex;flex-direction:column;justify-content:space-between}.hero{padding:clamp(44px,8vh,120px) 0 64px}.tag,small{font-size:12px;letter-spacing:2.5px;font-weight:600;text-transform:uppercase;color:#ecca8c}.tag:before{content:"";width:36px;border-top:1px solid}h1,h2,h3,p{margin:0}h1,h2,h3{font:normal 48px/1.1 Georgia,"Times New Roman",serif}h1{font-size:clamp(92px,9vw,146px);line-height:.91;letter-spacing:-.05em;margin:28px 0}i{color:#f5cb81}p{color:#efe9e1}.hero p{font-size:19px;max-width:455px;margin-bottom:32px}.primary,.soft{display:inline-flex;align-items:center;justify-content:center;gap:26px;padding:15px 26px;border-radius:32px;font-weight:600;background:#f5cb81;color:#211504}.primary:hover{color:#211504}.soft{color:#fff3e8;background:#ffffff10;border:1px solid #fff3}.route{width:100%;padding:28px 0 38px;border-top:1px solid #ffffff36}.route button{display:flex;align-items:center;gap:14px;text-align:left}.route svg{color:#ffe0a2;width:34px;height:34px}.route span{display:block;color:#e0d5c6;font-size:12px;margin-bottom:3px}.route b{height:1px;background:#fff3;flex:1;max-width:65px}
+dialog{background:#202022;color:inherit;border:1px solid #fff3;border-radius:22px;width:min(440px,93%);padding:24px}dialog::backdrop{background:#050505db}dialog button.item{display:block;width:100%;text-align:left;padding:9px;border-bottom:1px solid #fff1}dialog h3{font-size:30px}.danger{color:#ffb5af;margin-top:22px}
+.sheet{max-width:790px;margin:36px auto 80px}.sheet h2{margin:20px 0 12px}.bar{height:4px;background:#ffffff26;margin:14px 0 28px;border-radius:5px}.bar div{height:100%;background:#f5cb81;border-radius:5px}.muted{color:#cfc6b8;font-size:14px}.card{background:#1c1d20;border:1px solid #ffffff19;border-radius:22px;padding:26px;margin:22px 0}.card h3{font-size:29px;margin-bottom:14px;color:#f4d298}.field+.field{margin-top:24px}.label{display:block;font-weight:600;margin-bottom:12px;font-size:17px}.opts{display:flex;flex-wrap:wrap;gap:8px}.opt,select{padding:8px 14px;border:1px solid #deb57266;border-radius:20px;font-size:15px}select{background:#1c1d20}.on,.on:hover{background:#f6cf8c;color:#221907}.on:before{content:"✓ "}.score{display:grid;grid-template-columns:repeat(10,1fr);gap:4px}.score button{padding:8px 0}.score .on:before{content:none}textarea{display:block;width:100%;border:1px solid #ffffff29;background:#050608a8;border-radius:12px;resize:vertical;padding:12px 14px;margin-top:12px;min-height:52px}textarea::placeholder{color:#bbb5a9}.nav{flex-wrap:wrap}.sheet>.nav{margin:20px 0}.wheel{display:block;width:min(100%,390px);margin:auto}.result{height:45vh;font-size:16px}.actions{display:flex;gap:10px;flex-wrap:wrap;margin:16px 0}.actions button{padding:13px 20px}#msg{color:#ffd890}body:has(.sheet){background:radial-gradient(ellipse at 75% 0,#44301c,transparent 650px),#101113}
+@media(max-width:760px){header{height:72px}.brand{font-size:19px;gap:8px}.brand svg{width:30px}.menu{font-size:13px}.cover{min-height:calc(100svh - 72px)}.hero{padding:40px 0 220px}.hero p{font-size:16px;max-width:345px;margin-bottom:22px}.tag,small{font-size:10px;letter-spacing:1.6px}h1{font-size:clamp(68px,19vw,96px);margin:20px 0}.route{display:grid;grid-template-columns:1fr 1fr;gap:20px 8px;padding:22px 0}.route b{display:none}.route button{gap:9px;font-size:13px}.route svg{width:25px}.sheet h2{font-size:35px}.card{padding:17px;margin:16px -6px}.label{font-size:16px}.opt{font-size:14px}.sheet{margin-top:24px}.primary,.soft{padding:13px 18px;gap:12px}.muted{font-size:13px}.score{gap:3px}.card h3{font-size:25px}}
+.opt,.card h3{overflow-wrap:anywhere;max-width:100%}
+body:has(.cover){background:#050507;isolation:isolate}
+#scene{background:#050507;overflow:hidden}
+#scene:before{content:"";position:absolute;inset:0 auto 0 74%;width:57%;transform:translateX(-50%);background:url(cover.jpg) center/auto 100% no-repeat;mask-image:linear-gradient(to right,transparent,#000 22% 78%,transparent);max-width:57vh}
+#scene:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#060709 0%,#060709cd 8%,transparent 19%),linear-gradient(90deg,#050507 8%,transparent 67%)}
+.primary,.on,.on:hover{background:linear-gradient(108deg,#f9dfab,#eab867);color:#201405}
+.primary{box-shadow:0 6px 32px #df9d3517}
+.card,dialog{border-color:#e4bd7d35}
+.bar div{background:linear-gradient(90deg,#b77e38,#f9da97)}
+.hero p,.hero h1,.tag,.route button{text-shadow:0 2px 9px #000}
+@media(max-width:760px){
+header{height:62px}
+.cover{min-height:calc(100svh - 62px)}
+#scene:before{inset:62px 0 0;width:100%;max-width:none;transform:none;background-size:auto 100%;mask-image:none}
+#scene:after{background:linear-gradient(to bottom,transparent 23%,#04050824 30%,#040508af 47%,#040508af 65%,transparent 81%,#050507cf 87%,#050507 100%)}
+.hero{padding:clamp(170px,25svh,310px) 0 clamp(80px,13svh,190px);text-align:center}
+.tag{justify-content:center}
+.tag:after{content:"";width:36px;border-top:1px solid}
+h1{font-size:clamp(55px,16vw,86px);margin:16px 0}
+.hero p{margin:0 auto 20px;text-shadow:0 1px 5px #000,0 1px 12px #000}
+.route{padding:16px 0;gap:12px 8px;background:#05050791;box-shadow:0 10px 24px 12px #0505078a}
+}
+@media(min-width:500px) and (max-width:760px){#scene:before{width:min(100%,55svh);left:50%;transform:translateX(-50%);mask-image:linear-gradient(to right,transparent,#000 17% 83%,transparent)}} 
+body{padding-top:var(--tg-content-safe-area-inset-top,0px);padding-bottom:max(env(safe-area-inset-bottom),var(--tg-content-safe-area-inset-bottom,0px))}
+button{touch-action:manipulation}
+@media(max-width:370px){header{width:93%}.brand{font-size:17px}.brand svg{width:25px}.menu{font-size:12px;gap:6px}.menu:before{width:14px}.route button{font-size:12px}}
+</style></head><body>
+<header><button class="brand" onclick="go(-1)"><svg aria-hidden="true" width="36" height="34" viewBox="347 188 554 506" style="overflow:hidden;flex-shrink:0"><defs><filter id="goldMark" color-interpolation-filters="sRGB"><feColorMatrix type="matrix" values="1 0 0 0 0 0 1 0 0 0 0 0 1 0 0 0 9 0 0 -0.75"/></filter></defs><image width="1254" height="1254" filter="url(#goldMark)" href="brand.png"/></svg>Ирина Великая</button><button class="menu" onclick="menu()">Содержание</button></header><main id="app"></main><dialog id="dlg"></dialog>
+<script>
+const $=id=>document.getElementById(id),app=$('app'),dlg=$('dlg'),esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;')
+const sdk=window.Telegram?.WebApp
+const tg=sdk&&(sdk.platform!=='unknown'||sdk.initData)?sdk:null
+const key='velikaya.planner.v1.'+(tg?.initDataUnsafe?.user?.id||'local')
+function backState(){
+if(tg?.isVersionAtLeast('6.1')){
+if(pos>=0||dlg.open)tg.BackButton.show()
+else tg.BackButton.hide()
+}}
+if(tg){
+tg.ready()
+tg.expand()
+if(tg.isVersionAtLeast('6.1')){
+tg.BackButton.onClick(()=>{if(dlg.open)dlg.close();else if(pos>=0)go(pos-1)})
+dlg.addEventListener('close',backState)
+if(tg.isVersionAtLeast('6.9'))tg.setHeaderColor('#101113')
+tg.setBackgroundColor('#101113')
+}}
+let data={},pos=-1,ok=true
+try{data=JSON.parse(localStorage.getItem(key))||{}}catch{ok=false}
+function save(){try{localStorage.setItem(key,JSON.stringify(data));ok=true}catch{ok=false}if($('state'))$('state').textContent=ok?'Сохранено на устройстве':'Автосохранение недоступно'}
+const parts=['Прошлый год','Цели на год','План действий','Проверка курса'],icons=['<path d="M3 11a9 9 0 1 1 2 7M3 4v7h7M12 7v6l4 2"/>','<circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/>','<path d="M5 3h14v18H5zM8 8h8M8 12h8M8 16h4"/>','<circle cx="12" cy="12" r="10"/><path d="m7 17 3-7 7-3-3 7z"/>']
+const arrow='';
+function scene(){return '<div id="scene" aria-hidden="true"></div>'}
+const pages=[],fields={},months='Январь Февраль Март Апрель Май Июнь Июль Август Сентябрь Октябрь Ноябрь Декабрь'.split(' '),quarters=['Март','Июнь','Сентябрь','Декабрь'],areas=['Духовность','Здоровье','Отношения','Окружение','Финансы','Отдых','Обучение','Призвание']
+let page,group
+function add(section,title,desc){page={section,title,desc,groups:[]};pages.push(page)}
+function box(title='',period=''){group={title,period,items:[]};page.groups.push(group)}
+function q(id,label,list='',mode='multi'){let f={id,label,options:list?list.split('|'):[],mode};fields[id]=f;group.items.push(f)}
+const blocks='Мало времени|Не хватает знаний|Ограниченный бюджет|Страх ошибки|Усталость'
+add(0,'Чем запомнился прошлый год?','Вспомни по три события в работе и личной жизни. Выбирай подходящие ответы или записывай свои. Можно сочетать оба способа.')
+box();q('work','Какие достижения в работе ты хочешь отметить?','Завершение большого проекта|Повышение|Первый клиент|Смена профессии|Запуск своего дела|Новая квалификация')
+box();q('life','Что важного произошло в личной жизни?','Переезд|Семейное путешествие|Новая дружба|Возвращение к спорту|Новое увлечение|Время с близкими')
+add(0,'Шесть сфер жизни','Оцени каждую сферу от 1 до 10, где 10 означает полную удовлетворённость. Добавь по одному результату, которым гордишься.')
+;['Карьера и бизнес','Финансы','Здоровье и спорт','Семья и друзья','Личное развитие','Хобби и отдых'].forEach((a,i)=>{box(a);q('s'+i,'Как ты оцениваешь эту сферу?', '', 'score');q('r'+i,'Какой результат хочется отметить?',['Рост числа клиентов|Новая должность','Появились накопления|Закрыт кредит','Регулярные прогулки|Стабильный сон','Совместный отпуск|Еженедельные встречи','Пройден курс|Прочитано 12 книг','Освоено новое хобби|Выходные без работы'][i])})
+add(0,'Уроки прошлого года','Подумай, что помогало двигаться вперёд и что хочется изменить.')
+box();q('skill','Какой навык оказался самым ценным?','Переговоры|Делегирование|Планирование|Работа с командой')
+q('self','Что удалось понять о себе?','Мне важна поддержка|Я умею начинать заново|Мне нужен отдых между проектами')
+q('stop','Что мешало достичь большего?',blocks)
+box();q('take','Что берёшь в наступающий год?','Утренние прогулки|Дневник успехов|Планирование недели')
+q('leave','Что оставляешь в прошлом?','Переработки|Сравнение с другими|Привычку всё откладывать')
+const goals=['Работа и бизнес','Личное и финансы','Здоровье и развитие']
+goals.forEach((g,i)=>{
+add(1,g,'Цель '+(i+1)+' из 3. Выбери один результат или введи свой. Отдельно укажи старт и срок достижения. Если пока не знаешь точную цифру, оставь критерий пустым.')
+box();q('g'+i,'Чего хочешь достичь в наступающем году?',['Запустить свой проект|Получить повышение|Расширить клиентскую базу','Создать финансовую подушку|Организовать семейное путешествие|Накопить на обучение','Начать регулярно тренироваться|Освоить новый навык|Наладить режим сна'][i],'one')
+q('base'+i,'Что уже есть на старте? Укажи число клиентов, готовность проекта или текущую частоту занятий.','Начинаю с нуля|Пока не измеряю','one')
+q('start'+i,'Когда начнёшь действовать?','Сегодня|В январе|Уже в процессе','one')
+q('date'+i,'К какому сроку нужен итоговый результат?','К концу марта|К концу июня|К концу сентября|К концу декабря','one')
+q('metric'+i,'Как измеришь результат именно этой цели?',['10 новых клиентов|Первые 5 продаж|Подписан договор на новую должность','Резерв на 3 месяца расходов|7 дней отдыха вместе|Накоплено 100 000 ₽','3 тренировки в неделю в течение 2 месяцев|Готов учебный проект|8 часов сна 5 дней в неделю'][i])
+box();q('risk'+i,'В чём главный вызов?',blocks);q('help'+i,'Кто или что поможет?','Наставник|Близкие|Команда|Курс|Время в календаре')
+})
+add(1,'Цели по кварталам','Что будет готово к концу каждого квартала? Если цель достигнута раньше, подумай, как удержать результат.')
+goals.forEach((g,i)=>{box('@'+i);quarters.forEach((m,j)=>q('q'+i+j,m+' · итог квартала',['Составлен план|Определена точка старта','Получен первый результат|Выполнена половина плана','Устранено главное препятствие|Выполнено 75% плана','Цель достигнута|Результат сохраняется месяц'][j]))})
+add(1,'Что ещё важно?','Это идеи на случай, если останутся время и ресурсы. Обязательные дела можно указать на последнем шаге.')
+box();['Отношения','Навыки','Финансы','Здоровье'].forEach((a,i)=>q('extra'+i,a,['4 поездки с семьёй|Вечер вдвоём каждую неделю|Еженедельный звонок близкому человеку','Провести 3 выступления|Прочитать книгу на иностранном языке','Вести учёт расходов 3 месяца|Откладывать 5% дохода','Гулять 30 минут в день|Посещать бассейн по субботам'][i]))
+add(2,'На что ты будешь опираться?','Выбери два навыка, одно или два убеждения и три привычки, которые помогут идти к цели.')
+box();q('learn','Какие навыки хочешь развить?','Управление временем|Переговоры|Эмоциональная устойчивость|Делегирование')
+q('belief','Какие убеждения мешают?','Нужно всё контролировать|Просить помощи стыдно|Ошибаться нельзя')
+q('ritual','Какие практики добавишь в расписание?','План на день|Обзор недели|Воскресенье без соцсетей|Прогулка после работы|Дневник эмоций')
+add(2,'Первые 90 дней','Определи фокус каждого месяца и три конкретных действия. В своих ответах можно указать даты.')
+months.slice(0,3).forEach((m,i)=>{box(m);q('focus'+i,'На чём сосредоточишься?','Подготовка|Первый результат|Регулярность|Оценка прогресса','one');q('steps'+i,'Какие три шага сделаешь?',['Сверить бюджет|Забронировать время|Найти наставника|Сделать пробную версию','Провести первую встречу|Собрать обратную связь|Сравнить план и факт|Исправить ошибки','Измерить результат|Подвести итоги|Обновить расписание|Составить план на апрель'][i])})
+add(2,'Энергия и эмоции','Вспомни до пяти источников энергии и до пяти вещей, которые её отнимают.')
+box();q('fuel','Что тебя заряжает?','Природа|Музыка|Друзья|Творчество|Движение|Тишина');q('drain','Что забирает силы?','Новостная лента|Конфликты|Недосып|Лишние встречи|Спешка')
+box();q('trigger','Что чаще всего выводит из равновесия?','Критика|Срыв планов|Неопределённость|Нарушение границ');q('react','Как хочется реагировать в следующий раз?','Сделать три спокойных вдоха|Задать уточняющий вопрос|Взять паузу|Обозначить границы')
+add(3,'Итоги месяца','Возвращайся сюда в конце каждого месяца. Если год ещё не начался, переходи дальше. Для каждого месяца ответы сохраняются отдельно.')
+months.forEach((m,j)=>goals.forEach((g,i)=>{box('@'+i,m);const k='m'+j+'_'+i;q(k,'Удалось достичь намеченного?','Да|Частично|Нет','one');q(k+'a','Какое действие было самым важным?','Первый шаг|Проверка результата|Обращение за помощью');q(k+'b','Что мешало и как удалось справиться?','При нехватке времени помог перенос задач|Сложный вопрос помог решить эксперт');q(k+'c','Что изменишь в следующем месяце?','Пересмотрю сроки|Выделю больше времени|Упрощу задачу')}))
+add(3,'Колесо баланса','Оценка отражает только твою удовлетворённость. В конце квартала оцени каждую сферу от 1 до 10. Посмотри, что получило 5 баллов или меньше, и выбери одну небольшую перемену.')
+quarters.forEach((m,j)=>{box('','Квартал '+(j+1));areas.forEach((a,i)=>q('w'+j+i,a,'','score'));q('change'+j,'Что поможет восстановить баланс?','Освободить один вечер|Попросить о помощи|Вернуть любимое занятие')})
+add(3,'Как отметишь успех?','Подбери награды, которые будут радовать именно тебя.')
+box();[1,2,3,4,'Год'].forEach((n,i)=>q('award'+i,i===4?'За главную цель года':'За '+n+'-й квартал','День для себя|Ужин с близкими|Поездка|Мастер-класс|Подарок себе'))
+add(3,'Моё решение на год','Выбери главный ориентир. Укажи реальные ограничения, чтобы план вписался в твою жизнь.')
+box();q('main','Какая цель важнее всего?','','main');q('must','Что ещё обязательно сохранить в расписании?','Только главную цель|Все выбранные основные цели','one');q('later','Что можно отложить?','Дополнительные цели|Поездки|Покупки|Новые проекты');q('time','Сколько времени есть на цели?','2 часа в неделю|5 часов в неделю|10 часов в неделю','one');q('resource','Какие ресурсы и ограничения стоит учесть?','Без дополнительных расходов|Только по вечерам|Выходные оставляю для семьи|Есть поддержка команды')
+box();q('first','Какой шаг сделаешь сегодня?','Поставлю задачу в календарь|Составлю бюджет|Договорюсь о встрече');q('check','Когда будешь подводить итоги?','В последний день месяца|В последнее воскресенье месяца','one')
+const end=pages.length,val=id=>[...(data[id]?.a||[]),data[id]?.t?.trim()].filter(Boolean).join(' · '),goal=i=>val('g'+i)||goals[i],title=g=>g.title.startsWith('@')?'Цель '+(+g.title[1]+1)+' · '+goal(g.title[1]):g.title
+let period=0
+function metrics(i){
+const g=val('g'+i).toLowerCase()
+if(!g)return []
+let out=[]
+for(let [re,answers] of [
+[/прилож|мини.?ап|mini.?app/,['Опубликована первая версия приложения','10 пользователей прошли тестирование']],
+[/мероприят|конференц|форум/,['Мероприятие проведено','30 участников пришли на мероприятие']],
+[/клиент/,['10 новых клиентов','5 новых клиентов']],
+[/повышен/,['Подписан договор на новую должность']],
+[/свой проект/,['Проект запущен','Первые 5 продаж']],
+[/подушк|резерв/,['Резерв на 3 месяца расходов','Резерв на месяц расходов']],
+[/путешеств/,['7 дней отдыха вместе']],
+[/накоп/,['Накоплено 100 000 ₽']],
+[/трениров/,['3 тренировки в неделю в течение 2 месяцев','2 тренировки в неделю в течение месяца']],
+[/навык/,['Готов учебный проект']],
+[/режим сна/,['8 часов сна 5 дней в неделю']]
+])if(re.test(g))out.push(...answers)
+return out.length?out:['Готова первая версия','Результат проверен на практике']
+}
+const immediate=v=>/^(уже\s+)?(сегодня|сейчас|прямо сейчас|с сегодняшнего дня)[.!]?$/i.test(v.trim())
+function due(i){
+let d=val('date'+i).toLowerCase()
+let m=months.findIndex(x=>d.includes(x.toLowerCase().slice(0,3)))
+if(immediate(d))return -1;let a=d.match(/^\d{1,2}[./](\d{1,2})/) 
+if(a&&+a[1]>0&&+a[1]<=12)m=+a[1]-1
+return m<0?-1:Math.floor(m/3)
+}
+function stages(i,j){
+let t=due(i)
+if(t===j)return ['Цель достигнута','Результат проверен по критерию']
+if(t>=0&&j>t)return ['Поддерживаю результат','Проверяю устойчивость результата']
+return [j?'Проверен прогресс':'Получен первый результат','Выполнена часть плана',...(t<0?['Цель достигнута']:[])]
+}
+function removeOld(id,j){data[id].a.splice(j,1);save();refreshOptions(id)}
+function refreshOptions(id){
+let el=$('l'+id)
+if(!el)return
+el.parentElement.outerHTML=field(fields[id]);paint(id);grow($('l'+id).parentElement.querySelector('textarea'))
+}
+function field(f){
+let {id,mode,label,options}=f,score=mode==='score'
+if(score)options=Array.from({length:10},(_,i)=>String(i+1))
+if(mode==='main')options=goals.flatMap((g,i)=>val('g'+i)?['Цель '+(i+1)+' · '+goal(i)]:[])
+if(id.startsWith('metric'))options=metrics(+id.at(-1))
+if(/^q\d\d$/.test(id))options=stages(+id[1],+id[2])
+let outdated=(data[id]?.a||[]).filter(v=>!options.includes(v))
+return '<div class="field">' + (outdated.length?'<p class="muted">Ранее выбрано. Нажми, чтобы снять выбор.</p>'+outdated.map((v,j)=>'<button class="opt on" onclick="removeOld(\''+id+'\','+data[id].a.indexOf(v)+')">'+esc(v)+'</button>').join(''):'')+'<div class="label" id="l'+id+'">'+label+'</div><div class="opts '+(score?'score':'')+'">'+options.map((o,i)=>'<button class="opt" onclick="pick(\''+id+'\',this)">'+esc(o)+'</button>').join('')+'</div>'+(score?'':'<textarea rows="1" aria-labelledby="l'+id+'" placeholder="Свой вариант…" oninput="writeText(\''+id+'\',this)">'+esc(data[id]?.t||'')+'</textarea>')+'</div>'}
+function paint(id){document.querySelectorAll('#l'+id+' + div button').forEach(b=>{let on=data[id]?.a?.includes(b.textContent)||false;b.classList.toggle('on',on);b.setAttribute('aria-pressed',on)})}
+function exclusive(id){return /^(g\d|start\d|date\d|main|time|must)$/.test(id)}
+function pick(id,b){if(exclusive(id)&&data[id]?.t?.trim()){if(!confirm('Заменить свой ответ выбранным вариантом?'))return;data[id].t='';$('l'+id).parentElement.querySelector('textarea').value=''}let v=b.textContent,d=data[id]??={},a=d.a||[];d.a=a.includes(v)?a.filter(x=>x!==v):fields[id].mode==='multi'?[...a,v]:[v];changed(id);paint(id);wheel()}
+function changed(id){if(/^g\d$/.test(id))refreshOptions('metric'+id[1]);if(/^g\d$/.test(id)&&data.main?.a?.[0]?.startsWith('Цель '+(+id[1]+1)))data.main.a=[];save()}
+function grow(b){b.style.height='auto';b.style.height=b.scrollHeight+3+'px'}
+function writeText(id,b){if(exclusive(id)&&b.value.trim()&&data[id]?.a?.length){data[id].a=[];paint(id)}(data[id]??={}).t=b.value;grow(b);changed(id)}
+function wheel(){if(!$('wheel'))return
+let s='',pt=(a,r)=>[190+Math.sin(a*Math.PI/4)*r,160-Math.cos(a*Math.PI/4)*r].join(',')
+areas.forEach((a,i)=>{let n=Number(val('w'+period+i)),r=n*11
+s+='<path d="M190 160L'+pt(i-.5,r)+' A'+r+' '+r+' 0 0 1 '+pt(i+.5,r)+'Z" fill="'+(n<=5?'#bf7351':'#ebc075')+'"/><path stroke="#fff5" d="M190 160L'+pt(i-.5,110)+'"/><text transform="translate('+pt(i,136)+')" text-anchor="middle" fill="#fff" font-size="13">'+a+'</text>'})
+for(let i=1;i<=10;i++)s+='<circle cx="190" cy="160" r="'+i*11+'" fill="none" stroke="#fff4"/>'
+$('wheel').innerHTML=s}
+function menu(){dlg.innerHTML='<div class="nav"><h3>Содержание</h3><button onclick="dlg.close()">Закрыть</button></div>'+pages.map((p,i)=>'<button class="item" onclick="go('+i+')">'+(i+1)+'. '+p.title+(p.groups.some(g=>g.items.some(f=>val(f.id)))?' ✓':'')+'</button>').join('')+'<button class="item" onclick="go(end)">Мой план</button><button class="danger" onclick="resetAll()">Удалить ответы</button>';dlg.showModal();backState()}
+function resetAll(){if(confirm('Удалить все ответы на этом устройстве? Восстановить их будет нельзя.')){data={};save();go(-1)}}
+function go(n,keep=false){
+dlg.close();pos=n;backState();if(!keep)period=0
+if(n<0){app.innerHTML=scene()+'<div class="cover"><div class="hero"><div class="tag">Интерактивный гайд</div><h1>Годовой<br><i>планер</i></h1><p>Подведи итоги прошлого года, выбери цели на наступающий год и получи личную дорожную карту достижения целей.</p><button class="primary" onclick="go(data.last??0)">'+(data.last!=null?'Продолжить':'Начать планирование')+arrow+'</button></div><div class="route">'+parts.map((p,i)=>'<button onclick="go('+pages.findIndex(x=>x.section===i)+')"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.3" stroke="currentColor">'+icons[i]+'</svg><div><span>0'+(i+1)+'</span>'+p+'</div></button>').join('<b></b>')+'</div></div>';scrollTo(0,0);return}
+data.last=n;save()
+let p=pages[n],periods=p?[...new Set(p.groups.map(g=>g.period))]:[],groups=p?.groups.filter(g=>g.period===periods[period])||[]
+app.innerHTML='<div class="sheet"><div class="nav"><small>'+(p?parts[p.section]:'Финал')+'</small><span class="muted" id="state"></span></div><div class="bar"><div style="width:'+((n+1)/(end+1)*100)+'%"></div></div>'+(p?'<div class="muted">Шаг '+(n+1)+' из '+end+'</div><h2>'+p.title+'</h2><p>'+p.desc+'</p>'+(periods.length>1?'<div class="actions"><select aria-label="Период" onchange="period=this.selectedIndex;go(pos,true)">'+periods.map((o,i)=>'<option '+(i===period?'selected':'')+'>'+o+'</option>').join('')+'</select></div>':'')+(n===12?'<svg class="wheel" id="wheel" viewBox="0 0 380 320"></svg>':'')+groups.map(g=>'<div class="card">'+(g.title?'<h3>'+esc(title(g))+'</h3>'+(n===6?'<p style="margin-bottom:16px">'+esc(summary(+g.title[1]))+'</p>':''):'')+g.items.map(field).join('')+'</div>').join(''):finish())+'<div class="nav"><button class="soft" onclick="go(pos-1)">Назад</button>'+(p?'<button class="primary" onclick="nextStep()">'+(n===end-1?'Получить план':'Далее')+arrow+'</button>':'<button onclick="go(-1)">На главную</button>')+'</div></div>'
+save();groups.forEach(g=>g.items.forEach(f=>paint(f.id)));wheel();document.querySelectorAll('.field textarea').forEach(grow);scrollTo(0,0)}
+function nextStep(){go(pos+1)}
+function summary(i){
+let d=val('date'+i)
+return 'Старт — '+(val('start'+i)||(immediate(d)?d:'не указан'))+'. Срок результата — '+(!d||immediate(d)?'нужно оценить':d)+'. Критерий — '+(cleanMetric(i)||'предложит нейросеть')+'.'
+}
+function cleanMetric(i){
+let a=data['metric'+i]||{}
+return [...(a.a||[]).filter(v=>metrics(i).includes(v)),a.t?.trim()].filter(Boolean).join(' · ')
+}
+function prepare(){
+let notices=[],notes=[]
+for(let i=0;i<3;i++){
+let name=val('g'+i),d=val('date'+i),t=due(i),metric=cleanMetric(i),prefix='Цель '+(i+1)+' — '
+if(!name){
+if(d||val('metric'+i)||quarters.some((_,j)=>val('q'+i+j)))notices.push([3+i,prefix+'нет формулировки. Связанные ответы сохранены отдельно и не вошли в план.'])
+continue
+}
+if(val('metric'+i)!==metric)notices.push([3+i,prefix+'убран неподходящий шаблон критерия «'+data['metric'+i].a.filter(x=>!metrics(i).includes(x)).join(', ')+'». Проверь критерий.'])
+if(immediate(d))notices.push([3+i,prefix+'«'+d+'» учтено как начало действий. Срок получения результата предложит нейросеть.'])
+let lines=[prefix+name,summary(i)]
+for(let f of ['base','risk','help'])if(val(f+i))lines.push(fields[f+i].label+' '+val(f+i))
+for(let j=0;j<4;j++){
+let id='q'+i+j,a=data[id]||{},raw=val(id)
+let begun=immediate(d)||immediate(val('start'+i))||val('start'+i)==='Уже в процессе'||months.slice(0,3*(j+1)).some((_,m)=>val('m'+m+'_'+i+'a')||['Да','Частично'].includes(val('m'+m+'_'+i)));let conflict=v=>(begun&&/точка старта|точку старта/i.test(v))||t>=0&&((j>=t&&/составлен план|точка старта|половина плана|75%|первый результат|выполнена часть/i.test(v))||(j>t&&/цель достигнута/i.test(v)))
+let keep=[...(a.a||[]),a.t?.trim()].filter(v=>v&&!conflict(v)).join(' · ')
+if(raw!==keep)notices.push([6,prefix+quarters[j]+' — этап не согласуется со сроком или уже сделанным шагом. В промпт не вошло «'+[...(a.a||[]),a.t?.trim()].filter(v=>v&&conflict(v)).join(', ')+'».'])
+if(keep||t===j||t>=0&&j>t)lines.push(quarters[j]+' — '+[t===j?'проверить достижение к указанному сроку':t>=0&&j>t?'поддерживать результат':'',keep].filter(Boolean).join('. '))
+}
+notes.push(lines.join('\n'))
+}
+pages.forEach((p,k)=>{
+if(k>=3&&k<=6)return
+let content=p.groups.map(g=>{
+if(g.title.startsWith('@')&&!val('g'+g.title[1]))return ''
+let lines=g.items.filter(f=>val(f.id)).map(f=>f.label+' — '+val(f.id)).join('\n')
+return lines?[g.period,title(g),lines].filter(Boolean).join('\n'):''
+}).filter(Boolean).join('\n')
+if(content)notes.push('## '+({7:'Дополнительные идеи, только при наличии ресурсов',11:'Фактические наблюдения за месяцами, не новые цели',12:'Самооценка удовлетворённости по шкале от 1 до 10',13:'Пожелания к наградам, не обязательства'}[k]||p.title)+'\n'+content)
+})
+return {notes:notes.join('\n\n'),notices}
+}
+function review(){
+let {notices}=prepare()
+return '<div class="card"><h3>Проверь перед копированием</h3>'+goals.map((_,i)=>val('g'+i)?'<p><button style="text-align:left;text-decoration:underline" onclick="go('+(i+3)+')">'+esc(goal(i))+'</button><br>'+esc(summary(i))+'</p><br>':'').join('')+'<p>'+esc([val('time'),val('resource')].filter(Boolean).join(' · '))+'</p>'+notices.map(([n,v])=>'<p style="margin-top:12px;color:#fdd994">'+esc(v)+' <button style="text-decoration:underline" onclick="go('+n+')">Проверить</button></p>').join('')+'<p class="muted" style="margin-top:12px">Если данных не хватает, нейросеть предложит рабочий вариант и отметит допущения. Вернуться сюда можно через «Содержание» → «Мой план».</p></div>'
+}
+function promptText(){
+let {notes}=prepare()
+return `Помоги мне составить подробную, реалистичную дорожную карту на наступающий год. Пиши по-русски, обращайся ко мне на «ты». Ниже мои ответы как исходные данные. Учитывай только указанные факты. Отмечай свои предположения и не приписывай мне чужие цели.
+Сразу выдай полную дорожную карту в первом ответе. Не останавливайся на вопросах и не проси подтверждения перед составлением плана. При нехватке данных выбери осторожный рабочий сценарий, явно назови допущения и покажи, как скорректировать расчёты. Не выдумывай исходные показатели. Если нужны уточнения, задай до трёх необязательных вопросов только ПОСЛЕ готовой карты.
+
+Правила согласования ответов
+• Суть цели и мой явный приоритет важнее шаблонных критериев. Если критерий относится к другой задаче, предложи измеримый показатель именно для указанного результата. Для составной цели выдели отдельные результаты. Записи об обязательствах за месяц учитывай как контекст.
+• Различай дату начала и дату результата. «Сегодня» для длительной практики означает первый шаг. Соблюдай длительность привычки. Если срок нереален, покажи достижимый промежуточный результат к этому сроку и предложи дату завершения отдельно.
+• Срок цели важнее черновых квартальных этапов. При расхождении перестрой этапы до срока, затем планируй поддержание. Сохрани уже выполненные действия из ежемесячных итогов. Не считай первый шаг выполнением всей цели.
+• Время и бюджет — общие ограничения для всех целей вместе. Покажи сумму часов по неделе. При нулевом дополнительном бюджете используй бесплатные варианты. Дополнительные идеи, привычки и награды не превращай в обязательства без моего указания. Вынеси то, что не помещается, в отдельный список с условиями возврата.
+• Низкая оценка отношений не говорит о наличии или отсутствии партнёра и не противоречит желанию проводить время вместе. Не предполагай семейный статус, при необходимости дай варианты с близким человеком и самостоятельно.
+
+1. Кратко свяжи уроки прошлого года, сильные стороны, ресурсы и ограничения с целями. В начале перечисли только существенные допущения.
+2. Расставь цели по приоритету, сохрани мой главный выбор. Для каждой сформулируй результат, исходную точку, критерий успеха, срок, необходимые ресурсы и зависимости. Если данных о старте нет, предложи способ измерить его. Сверь нагрузку с доступным временем и бюджетом. Объясни, что можно отложить.
+3. Сделай таблицу по каждой цели на четыре квартала с контрольными результатами к концу марта, июня, сентября и декабря. Учти мои сроки и уже достигнутые результаты. После достижения цели запланируй поддержание результата.
+4. Распиши все 12 месяцев. Для первых 90 дней дай по три конкретных действия на месяц и план по неделям с оценкой часов и проверяемым итогом. Для первой недели предложи расписание по дням. Оставь время на отдых и непредвиденные дела.
+5. Для каждого препятствия предложи план «если …, то …» и минимальный вариант действий на сложную неделю. Подбери подходящие ритуалы, поддержку и награды с учётом времени, энергии, эмоциональных реакций и бюджета. Учти проседающие сферы колеса баланса.
+6. Дай шаблон ежемесячного обзора с показателями «план / факт», правилами корректировки и вопросами для квартальной проверки баланса. Заверши одним конкретным действием на ближайшие 15 минут.
+
+Мои ответы:\n`+notes}
+function hasGoal(){return val('main')||goals.some((_,i)=>val('g'+i))}
+function roadmap(){
+let main=val('main'),ids=[0,1,2].filter(i=>val('g'+i))
+ids.sort((a,b)=>Number(main.includes(val('g'+b)))-Number(main.includes(val('g'+a))))
+let plan=[main?'В центре внимания — '+main:'Начни с одной цели и проверь, сколько времени она занимает.',[val('time'),val('resource')].filter(Boolean).join(' · '),'Сегодня — '+(val('first')||'выдели 15 минут и запиши, что уже есть и какой результат хочешь увидеть через неделю.')]
+for(let i of ids.length?ids:[-1]){
+let name=i<0?main:val('g'+i),t=due(i),metric=cleanMetric(i)
+let step=/клиент/i.test(name)?'Составь список из пяти потенциальных клиентов и подготовь одно предложение.':/трениров/i.test(name)?'Выбери удобные дни для занятий и отметь первую тренировку в календаре.':/накоп|подушк/i.test(name)?'Запиши обязательные расходы и сумму, которую можешь отложить.':/проект|прилож/i.test(name)?'Опиши минимальную версию и покажи первый набросок одному человеку.':'Разбей цель на три задачи и поставь первую в календарь.'
+plan.push('','◆ '+name,'На старте — '+(val('base'+i)||'зафиксируй исходный показатель до первого шага.'),'Первая неделя — '+step,'Проверка результата — '+(metric||'выбери наблюдаемый показатель и запиши целевое значение.')+(val('date'+i)&&!immediate(val('date'+i))?' Срок — '+val('date'+i):''))
+let lines=prepare().notes.split('\n'),k=lines.indexOf('Цель '+(i+1)+' — '+name)
+quarters.forEach((m,j)=>{let line=k<0?'':lines.slice(k+1).join('\n').split(/\n(?:Цель [123] — |## )/)[0].split('\n').find(l=>l.startsWith(m+' — '));plan.push(line||m+' — '+(t>=0&&j>=t?'проверь и закрепи результат.':['сверь первый результат с исходной точкой.','оцени темп и скорректируй объём задач.','устрани главное препятствие.','подведи итог по выбранному показателю.'][j]))})
+if(val('risk'+i))plan.push('Если помешает «'+val('risk'+i)+'», сократи задачу до одного небольшого действия и выбери новую дату проверки.')
+if(val('help'+i))plan.push('Опора — '+val('help'+i))
+}
+plan.push('','Первые 90 дней')
+months.slice(0,3).forEach((m,i)=>plan.push(m+' — '+([val('focus'+i),val('steps'+i)].filter(Boolean).join('. ')||['Выдели время на первую задачу.','Сверь темп с доступным временем.','Сравни результат с исходной точкой.'][i])))
+plan.push('','Сверка — '+(val('check')||'в конце каждого месяца')+'. Запиши план и факт, отметь, что помогло, и выбери следующий шаг.')
+return '<div class="card"><h3>Твоя дорожная карта</h3><div style="white-space:pre-line;overflow-wrap:anywhere">'+esc(plan.join('\n'))+'</div></div><h3>Подробный план с нейросетью</h3>'
+}
+function finish(){return '<h2>Твой план на год</h2>'+(hasGoal()?roadmap()+review()+'<p>Проверь ответы перед отправкой. Скопируй текст целиком и вставь в чат с нейросетью, чтобы получить дорожную карту на год. Приложение само ничего не отправляет.</p><div class="actions"><button class="primary" onclick="copyText()">Скопировать промпт</button><button class="soft" onclick="downloadText()">'+(tg?'Выделить текст':'Скачать .txt')+'</button></div><p id="msg" role="status"></p><textarea class="result" aria-label="Промпт" readonly>'+esc(promptText())+'</textarea>':'<div class="card"><p>Для дорожной карты укажи хотя бы одну цель. Остальные вопросы можно пропустить.</p><br><button class="primary" onclick="go(end-1)">Выбрать главную цель</button></div>')}
+async function copyText(){let b=document.querySelector('.result'),copied=false;try{await navigator.clipboard.writeText(b.value);copied=true}catch{b.focus();b.select();try{copied=document.execCommand('copy')}catch{}}$('msg').textContent=copied?'Промпт скопирован':'Текст выделен. Выбери «Копировать» в меню устройства.'}
+function downloadText(){if(tg){let b=document.querySelector('.result');b.focus();b.select();b.setSelectionRange(0,b.value.length);$('msg').textContent='Выбери «Копировать» в меню устройства.';return}let a=document.createElement('a');a.href=URL.createObjectURL(new Blob(['\ufeff',promptText()],{type:'text/plain;charset=utf-8'}));a.download='Мой план на год.txt';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),3000)}
+matchMedia('(max-width:760px)').onchange=()=>{if(pos<0)go(-1)}
+go(-1)
+</script></body></html>
