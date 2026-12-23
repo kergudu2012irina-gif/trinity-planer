@@ -1,0 +1,83 @@
+/* Daily workspace uses Trinity's own charcoal/gold palette and typography. */
+.workspace-active {background:radial-gradient(ellipse at 82% 0,#483222 0,transparent 35rem),#101113;isolation:auto}
+.workspace-active header {height:72px;width:min(1240px,93%);border-bottom-color:#d6ad6333}
+.workspace-active header .menu{display:none}
+.workspace-active main {width:min(1240px,93%);padding:16px 0 90px}
+.ws{--ink:#fff5e8;--gold:#f2ce86;--muted:#c9bfb1;--panel:#1b1c20;--line:#cba15a38;color:var(--ink);font:16px/1.45 "Segoe UI",Arial,sans-serif}
+.ws *{min-width:0}
+.ws h1{font:normal clamp(35px,5.5vw,62px)/1.07 Georgia,serif;margin:0 0 5px;letter-spacing:-.03em}
+.ws h2{font:normal clamp(23px,3vw,31px)/1.15 Georgia,serif;margin:0 0 12px;color:#f5d399}
+.ws h3{font:600 16px/1.3 "Segoe UI",Arial,sans-serif;margin:0 0 8px;color:#fff4e8}
+.ws p{color:inherit;margin:0}
+.ws .muted{color:var(--muted);font-size:13px;letter-spacing:initial;text-transform:none;font-weight:400}
+.ws .eyebrow{font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);font-weight:600;margin-bottom:8px}
+.ws .ws-row{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.ws .ws-between{justify-content:space-between}
+.ws .ws-stack{display:grid;gap:10px}
+.ws .ws-grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:14px}
+.ws .span12{grid-column:span 12}.ws .span8{grid-column:span 8}.ws .span7{grid-column:span 7}.ws .span6{grid-column:span 6}.ws .span5{grid-column:span 5}.ws .span4{grid-column:span 4}
+.ws .ws-card{border:1px solid var(--line);border-radius:18px;background:linear-gradient(145deg,#222025,#17181b);padding:19px;box-shadow:0 12px 30px #00000014;overflow:hidden}
+.ws-nav{display:flex;gap:7px;overflow-x:auto;scrollbar-width:thin;padding:12px 0 16px;position:sticky;top:0;background:#101113ed;z-index:5;backdrop-filter:blur(8px)}
+.ws-nav button,.ws .ws-action {flex:0 0 auto;padding:10px 14px;border:1px solid #d5ad6a3d;border-radius:12px;background:#ffffff06;color:inherit;font-weight:600;font-size:14px;cursor:pointer;text-decoration:none}
+.ws-nav button.active,.ws .ws-primary{color:#211708!important;background:linear-gradient(110deg,#f8dfaf,#e5af60)!important;border-color:#f4cd80!important}
+.ws .ws-action:hover,.ws-nav button:hover{border-color:var(--gold);filter:brightness(1.13)}
+.ws button:disabled{opacity:.42;cursor:not-allowed}
+.ws button:focus-visible,.ws input:focus-visible,.ws textarea:focus-visible,.ws select:focus-visible{outline:2px solid #f5ca76;outline-offset:3px}
+.ws .ws-input,.ws input:not([type=checkbox]):not([type=range]),.ws textarea,.ws select{box-sizing:border-box;width:100%;margin:0;border:1px solid #dbb87252;border-radius:10px;padding:10px 12px;background:#0e0e13;color:var(--ink);font:inherit;min-height:42px}
+.ws input[type=date],.ws input[type=time]{color-scheme:dark;max-width:180px}
+.ws textarea{min-height:90px;resize:vertical;display:block}
+.ws label{font-weight:600;font-size:14px;color:#f8e6cb}
+.ws label input,.ws label select,.ws label textarea{margin-top:5px!important}
+.ws .ws-progress{height:8px;border-radius:99px;background:#ffffff12;overflow:hidden;min-width:65px;margin-top:8px}
+.ws .ws-progress>span{display:block;height:100%;background:linear-gradient(90deg,#a77536,#f3cf86);border-radius:99px}
+.ws .metric{font-size:25px;font-weight:700;color:#f6d699}
+.ws .task{padding:10px 0;border-bottom:1px solid #ffffff0d;display:flex;align-items:flex-start;gap:10px}
+.ws .task:last-child{border-bottom:0}
+.ws .task input[type=checkbox],.ws .habit input[type=checkbox]{width:22px;height:22px;accent-color:#e4b668;flex:0 0 auto;cursor:pointer;margin:2px 0 0}
+.ws .task-body{flex:1;overflow-wrap:anywhere}
+.ws .task-title{font-weight:650;font-size:15px;text-align:left;color:#fff4e5;background:none;border:0;padding:0;cursor:pointer}
+.ws .task.done .task-title{text-decoration:line-through;color:#b9b5b1}
+.ws .task .mini{font-size:12px;color:#e3c180;display:flex;gap:8px;flex-wrap:wrap;margin-top:3px}
+.ws .pill{font-size:11px;line-height:1.2;padding:4px 8px;border-radius:99px;background:#a87d4826;color:#f4d0a1;max-width:100%;overflow-wrap:anywhere;display:inline-block}
+.ws .ws-tag{padding:6px 9px;border-radius:8px;border:1px solid #b68b4b55;font-size:12px;color:#f4ce90;background:#09090b;cursor:pointer}
+.ws .ws-tag[aria-pressed=true]{color:#252014;background:#f4c989}
+.ws .ws-empty{color:var(--muted);font-size:14px;border:1px dashed #d1af6540;padding:12px;border-radius:12px}
+.ws .ws-date{width:160px!important;flex:0 1 160px}
+.ws .ws-notice{margin:10px 0;padding:11px 13px;border:1px solid #f0bf713c;border-radius:11px;color:#f4d39e;background:#d3a65b0c}
+.ws .ws-warn{border-color:#f79c8c70;color:#ffc2b8;background:#d56d4b14}
+.ws .ws-days{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:7px}
+.ws .ws-day{border:1px solid #dfb76842;border-radius:12px;padding:10px 6px;min-height:76px;text-align:center;background:#111216;cursor:pointer}
+.ws .ws-day:hover,.ws .ws-day.is-day{border-color:#f5ce86;background:#e1b4671f}
+.ws .ws-day.today{box-shadow:inset 0 0 0 1px #e6b867}
+.ws .ws-day small{font-size:10px;display:block;letter-spacing:0;color:#e8c78c}
+.ws .ws-calendar{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:5px}
+.ws .ws-calendar .ws-day{min-height:65px;padding:6px 2px}
+.ws .ws-calendar .empty{color:transparent;border-color:transparent;background:none;cursor:default}
+.ws .habit{display:flex;align-items:center;gap:9px;padding:8px 0;border-bottom:1px solid #ffffff0b}
+.ws .ws-habitgrid{display:grid;grid-template-columns:minmax(74px,1.8fr) repeat(7,minmax(25px,1fr));align-items:center;gap:3px;overflow:hidden}
+.ws .ws-habitgrid>*{min-width:0;overflow-wrap:anywhere}
+.ws .ws-habitgrid button{width:100%;aspect-ratio:1;border:1px solid #c49a5a55;border-radius:7px;font-size:13px;background:#101114;color:#eee4d8}
+.ws .ws-habitgrid button[aria-pressed=true]{background:#e5ba69;color:#211608}
+.ws input[type=range]{width:100%;accent-color:#eac16e;cursor:pointer}
+.ws .ws-form{display:grid;gap:12px}
+.ws .ws-form .two{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.ws-dialog{width:min(600px,94%);padding:18px;background:#1a1b20;border:1px solid #d3a76070;border-radius:18px;max-height:88svh;overflow:auto;color:#fff5e8}
+.ws-dialog::backdrop{background:#050507dc}
+.ws .ws-dialog .danger,.ws .danger{color:#ffb6a8;background:transparent;border-color:#c9716450}
+.ws .ws-delete{font-size:13px;color:#f4b4a7}
+.ws .ws-yeargrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:9px}
+.ws .ws-yeargrid button{font-weight:550;min-height:83px;text-align:left;padding:10px;border:1px solid #c99f5b50;border-radius:11px;background:#101114}
+.ws .ws-yeargrid small{letter-spacing:0}
+.ws .ws-checkline{display:flex;align-items:center;gap:8px}
+.ws .ws-checkline input{width:20px;height:20px;accent-color:#e7bd72}
+.ws .ws-journal-list button{text-align:left;overflow-wrap:anywhere}
+.ws .ws-journal-list button:hover{text-decoration:underline}
+.ws .ws-footer{margin:22px 0;color:#aa9e8e;font-size:12px}
+.ws .ws-cover-action{margin-top:12px}
+.ws-backup-raw{max-height:130px}
+.hero .daily-entry{margin:9px 0 0 7px;white-space:normal}
+.annual-workspace-entry{margin:14px 0}
+@media(max-width:850px){.ws .span8,.ws .span7,.ws .span5,.ws .span4{grid-column:span 12}.ws .span6{grid-column:span 6}.ws .ws-card{padding:15px}.ws .ws-yeargrid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:560px){.workspace-active header{height:58px}.workspace-active main{width:94%;padding-top:8px}.ws .span6{grid-column:span 12}.ws .ws-card{padding:13px;border-radius:14px}.ws .ws-grid{gap:9px}.ws-nav{margin:0 -1.5%;padding:8px 1.5% 10px}.ws-nav button,.ws .ws-action{font-size:12px;padding:9px 11px}.ws .ws-days{gap:3px}.ws .ws-day{min-height:67px;padding:8px 3px;font-size:12px}.ws .ws-calendar .ws-day{min-height:52px;font-size:12px}.ws .ws-form .two{grid-template-columns:1fr}.ws .ws-yeargrid{grid-template-columns:repeat(3,minmax(0,1fr))}.ws .ws-yeargrid button{font-size:14px}.ws .ws-habitgrid{font-size:12px}.ws .ws-date{width:auto!important;flex:1}.ws .task input[type=checkbox]{width:20px;height:20px}.hero .daily-entry{margin:8px 0 0}.ws .metric{font-size:23px}}
+
+.ws .ws-calendar .outside{opacity:.57}
