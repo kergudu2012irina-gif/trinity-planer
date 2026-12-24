@@ -178,3 +178,7 @@ body.home-is-open{overflow:hidden}.home-screen{position:fixed;inset:0;z-index:90
 .author-contact-home{background:linear-gradient(130deg,#2c2025,#211a1b);color:#f3e5d3;--line-color:#cba66a55;--muted-text:#d8cab9;--accent:#e4ba74}
 .author-contact-home .author-contact-kicker{color:#d7b780}
 @media(max-width:600px){.author-contact{padding:16px;gap:12px}.author-contact-copy{flex-basis:100%}.author-contact .author-contact-link{width:100%;font-size:13px}}
+
+/* Compact lesson registration-link affordance; no video or registration is embedded. */
+.lesson-content .lesson-practice-link{display:flex;align-items:center;justify-content:center;text-align:center;min-height:44px;width:100%;text-decoration:none;padding:11px 12px;border:1px solid var(--accent,#e0bd79);border-radius:11px}
+.lesson-content .lesson-practice-link:focus-visible{outline:2px solid var(--accent,#e0bd79);outline-offset:3px}
