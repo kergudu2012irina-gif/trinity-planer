@@ -182,3 +182,38 @@ body.home-is-open{overflow:hidden}.home-screen{position:fixed;inset:0;z-index:90
 .lesson-art.lesson-art-cover{display:block;width:100%;height:auto;aspect-ratio:16/9;overflow:hidden;background:var(--surface,#211c1a)}
 .lesson-art.lesson-art-cover img{display:block;width:100%;height:100%;object-fit:contain;object-position:center}
 .lesson-card-index{display:block;align-self:flex-start;border:1px solid var(--line-color,#e6bd7744);border-radius:20px;padding:4px 9px;margin:0 0 11px;font-size:10px;font-weight:650;line-height:1.35;letter-spacing:.06em;color:var(--accent,#eac58b);background:var(--input,#211c1a)}
+
+/* Trinity 2.0: light daily-first layout. Existing color themes remain available. */
+:root[data-theme=pearl]{--canvas:#f7f1eb;--glow:#f5e6d5;--surface:#fffcf8;--text:#3f2b2c;--accent:#5c161d;--accent2:#94614b;--muted-text:#7e6559;--input:#fffdf9;--line-color:#e6d8cd;--btn-text:#fff8ef}
+.v2-flow{align-items:start;gap:12px}
+.ws .v2-hero{background:linear-gradient(135deg,#5c161d,#39131b)!important;border-color:#805146!important;color:#fff4e8!important;padding:19px!important;border-radius:20px!important}
+.ws .v2-hero h2,.ws .v2-hero p,.ws .v2-hero .metric,.ws .v2-hero .task-title,.ws .v2-hero .muted,.ws .v2-hero .v2-year,.ws .v2-hero b{color:#fff4e8!important}
+.ws .v2-hero .ws-action.ws-primary{background:#e8c99e!important;color:#5c161d!important;border-color:#e8c99e!important;width:100%;margin-top:8px}
+.ws .v2-hero .task{background:#ffffff0a!important;border-color:#ffffff30!important}
+.ws .v2-hero .ws-action:not(.ws-primary){color:#fff4e8!important;border:1px solid #f8e6d630;background:#ffffff09;margin:3px 4px 3px 0}
+.v2-actions{display:flex;flex-wrap:wrap;gap:7px;margin:9px 0}.v2-year{display:flex;align-items:center;justify-content:space-between;margin:9px 0}.v2-year b{font-size:clamp(18px,5vw,25px)}
+.v2-trio{display:flex;gap:10px;justify-content:space-between;margin:13px 0}.v2-trio span{flex:1;min-width:0;font-size:12px}.v2-trio b{display:block;font-size:17px;margin-top:8px;overflow-wrap:anywhere}
+.v2-quarter{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px;margin:10px 0}.v2-quarter>div{border:1px solid #ad8e5c55;border-radius:10px;padding:12px;color:inherit}
+.v2-expand{margin:8px 0;border:1px solid #ad8e5c55;padding:10px 12px;border-radius:12px}.v2-expand summary,.ws-card>summary{cursor:pointer;font-weight:600;margin-bottom:8px}
+.v2-habit-days{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px;margin:7px 0}.v2-habit-days button{min-width:0;padding:7px 1px;font-size:12px}.v2-habit-days button[aria-pressed=true]{background:#5c161d;color:#fff4e8}
+.habit-v2{padding:10px 0;border-bottom:1px solid #ad8e5c55}.finance-row{display:flex;gap:8px;align-items:center;padding:11px 0;border-bottom:1px solid #ad8e5c55}.finance-row>div{flex:1;min-width:0}.finance-row small{display:block}.finance-row b{font-size:13px;text-align:right}
+.v2-wheel-labels{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:5px;margin:7px 0}.v2-wheel-labels>.ws-action{font-size:11px;white-space:normal;text-align:left;padding:7px 8px;min-height:44px}
+@media(max-width:620px){.ws-grid.v2-flow{grid-template-columns:repeat(2,minmax(0,1fr))}.ws-grid.v2-flow>.span12{grid-column:1/-1}.ws-grid.v2-flow>.span6{grid-column:span 1;min-width:0}.ws-grid.v2-flow>.span6 .ws-row{flex-wrap:wrap}.ws-grid.v2-flow .ws-card{padding:13px}.v2-flow .wheel{max-width:230px;display:block;margin:auto}.v2-flow .ws-action{white-space:normal}.ws-grid.v2-flow>.span6:has(textarea){grid-column:1/-1}.v2-trio{flex-wrap:wrap}.v2-habit-days button{min-height:44px}.finance-row{flex-wrap:wrap}.finance-row b{white-space:nowrap}.v2-hero .ws-primary{min-height:42px}}
+
+/* Finance guide card responsive fix */
+.ws .finance-guide-card{display:block;min-width:0;width:100%;box-sizing:border-box;padding:18px 19px!important}
+.ws .finance-guide-card>h2{display:block;font-size:13px;letter-spacing:.065em;line-height:1.35;margin:0 0 9px;text-align:left;overflow-wrap:anywhere}
+.ws .finance-guide-card>h3{display:block;font-size:clamp(20px,5vw,25px);line-height:1.52;margin:0 0 9px;text-align:left;max-width:100%;white-space:normal;overflow-wrap:anywhere}
+.ws .finance-guide-subtitle{display:block;font-size:14px;line-height:1.45;margin:0 0 15px;text-align:left;overflow-wrap:anywhere}
+.ws .finance-guide-actions{display:flex;flex-direction:column;align-items:stretch;gap:12px;width:100%;min-width:0}
+.ws .finance-guide-link{display:flex!important;align-items:center;justify-content:center;box-sizing:border-box;min-height:48px;width:100%;max-width:100%;margin:0!important;padding:12px 15px!important;text-align:center;line-height:1.35;white-space:normal;overflow-wrap:anywhere;text-decoration:none}
+.ws .finance-guide-support{display:block;box-sizing:border-box;margin:0;padding:7px 0;color:var(--accent);font-weight:600;line-height:1.45;text-align:center;text-decoration:underline;text-underline-offset:3px}
+.ws .finance-guide-support:focus-visible,.ws .finance-guide-link:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+@media(min-width:621px){.ws .finance-guide-card{padding:21px!important}.ws .finance-guide-actions{max-width:460px}}
+@media(max-width:375px){.ws .finance-guide-card{padding:15px!important}.ws .finance-guide-card>h3{font-size:20px}.ws .finance-guide-link{padding:12px 10px!important}}
+
+/* Compact home access instructions */
+#home-step-2 p{white-space:normal;overflow-wrap:anywhere;line-height:1.55}
+#home-step-2 .home-support-link{color:inherit;text-decoration:underline;text-decoration-color:currentColor;text-decoration-thickness:1px;text-underline-offset:3px}
+#home-step-2 .home-support-link:hover,#home-step-2 .home-support-link:focus-visible{text-decoration-thickness:2px}
+#home-step-2 .home-support-link:focus-visible{outline:2px solid currentColor;outline-offset:3px}
